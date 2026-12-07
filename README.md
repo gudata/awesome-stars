@@ -249,7 +249,6 @@
 - [wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) - WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com
 - [socketry/timers](https://github.com/socketry/timers) - Pure Ruby timers collections suitable for use with event loops
 - [mshahpazova/graphql-rails-api](https://github.com/mshahpazova/graphql-rails-api) - 
-- [st0yanov/action_mailer_pixel](https://github.com/st0yanov/action_mailer_pixel) - Tracks email open rate by including a tracking pixel in the message body.
 - [tenderlove/our_pc](https://github.com/tenderlove/our_pc) - Our Procedure Calls
 - [F-3r/xrandr.rb](https://github.com/F-3r/xrandr.rb) - A ruby interface to XrandR (http://www.x.org/wiki/Projects/XRandR)
 - [ashfurrow/mastodon](https://github.com/ashfurrow/mastodon) - My fork of Mastodon, see public branch for docs
